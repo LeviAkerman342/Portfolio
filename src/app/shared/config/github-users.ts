@@ -1,0 +1,1 @@
+export const GITHUB_USERS = ["424Nkita-Csharsfta4", "LeviAkerman342"] as const;
